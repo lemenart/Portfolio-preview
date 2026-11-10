@@ -4,7 +4,7 @@
  function attach(video){
   if(states.has(video))return;
   const hero=video.classList.contains('hero-video');
-  const frame=document.createElement('div');frame.className='video-frame'+(hero?' hero-media':'');
+  const frame=document.createElement('div');frame.className='video-frame'+(hero?' hero-media':'')+(video.classList.contains('case-video-visual-motion')?' case-video-visual-motion-frame':'');
   video.parentNode.insertBefore(frame,video);frame.append(video);
   const w=Number(video.getAttribute('width')),h=Number(video.getAttribute('height'));
   if(w>0&&h>0)frame.style.setProperty('--video-ratio',w+' / '+h);

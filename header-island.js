@@ -45,17 +45,41 @@
   const next=scrollY<=120;
   if(next!==atTop){atTop=next;setOpen(next);}
  }
- let hoverCloseTimer;
+ let hoverCloseTimer,nearHeader=false;
  const hoverPointer=matchMedia('(hover: hover) and (pointer: fine)');
- function cancelHoverClose(){clearTimeout(hoverCloseTimer);}
+ function cancelHoverClose(){clearTimeout(hoverCloseTimer);hoverCloseTimer=null;}
  function hoverOpen(){if(!desktop.matches||!hoverPointer.matches)return;cancelHoverClose();setOpen(true);}
  button.addEventListener('pointerenter',hoverOpen);
  brand.addEventListener('pointerenter',hoverOpen);
  header.addEventListener('pointerenter',cancelHoverClose);
  header.addEventListener('pointerleave',()=>{
   if(!desktop.matches||!hoverPointer.matches||scrollY<=120)return;
-  cancelHoverClose();hoverCloseTimer=setTimeout(()=>{if(desktop.matches&&scrollY>120&&!header.matches(':hover')&&!header.contains(document.activeElement))setOpen(false);},350);
+  cancelHoverClose();hoverCloseTimer=setTimeout(()=>{if(desktop.matches&&scrollY>120&&!nearHeader&&!header.matches(':hover')&&!header.contains(document.activeElement))setOpen(false);},350);
  });
+ // Proximity uses the expanded footprint without placing an invisible layer over links.
+ let pointerFrame=0,pointerX=0,pointerY=0;
+ document.addEventListener('pointermove',event=>{
+  if(!desktop.matches||!hoverPointer.matches||event.pointerType==='touch')return;
+  pointerX=event.clientX;pointerY=event.clientY;
+  if(pointerFrame)return;
+  pointerFrame=requestAnimationFrame(()=>{
+   pointerFrame=0;
+   const rect=header.getBoundingClientRect(),style=getComputedStyle(header);
+   const gap=parseFloat(style.getPropertyValue('--island-gap'))*parseFloat(getComputedStyle(document.documentElement).fontSize)||8;
+   const givenWidth=given.offsetWidth,actionsWidth=parseFloat(style.getPropertyValue('--actions-width'))||actionItems.scrollWidth;
+   const navWidth=parseFloat(style.getPropertyValue('--nav-width'))||nav.scrollWidth;
+   const padding=16;
+   const left=rect.left-givenWidth-gap-actionsWidth-padding,right=rect.right+gap+navWidth+padding;
+   const midpoint=(left+right)/2,halfWidth=(right-left)/2;
+   const centerWeight=Math.max(0,1-Math.pow((pointerX-midpoint)/halfWidth,2));
+   const bottomPadding=padding*(1+2*centerWeight);
+   nearHeader=pointerX>=left&&pointerX<=right&&pointerY>=rect.top-padding&&pointerY<=rect.bottom+bottomPadding;
+   if(nearHeader){cancelHoverClose();if(!header.classList.contains('island-open'))setOpen(true);}
+   else if(scrollY>120&&!header.matches(':hover')&&!header.contains(document.activeElement)){
+    if(!hoverCloseTimer)hoverCloseTimer=setTimeout(()=>{hoverCloseTimer=null;if(!nearHeader&&!header.matches(':hover'))setOpen(false);},350);
+   }
+  });
+ },{passive:true});
  button.onclick=()=>{cancelHoverClose();setOpen(!header.classList.contains('island-open'));};
  document.addEventListener('click',e=>{if((active||mobile)&&!header.contains(e.target))setOpen(false);});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&header.classList.contains('island-open')){setOpen(false);button.focus();}});

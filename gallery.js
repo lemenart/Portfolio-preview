@@ -7,7 +7,7 @@
   $('lightbox-image').alt=record.title || 'Фрагмент работы';
   $('lightbox-title').textContent=record.title;
   const link=$('lightbox-link');link.hidden=!record.link;
-  if(record.link){link.href=record.link;link.textContent=record.link==='cases/tetk.html'?'Смотреть кейс ТЭТК ↗':'Смотреть кейс ↗';link.target=/^https?:/.test(record.link)?'_blank':'_self';link.rel='noopener noreferrer';}
+  if(record.link){link.href=record.link;link.innerHTML=record.link==='cases/tetk.html'?'Смотреть кейс ТЭТК <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>':'Смотреть кейс <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>';link.target=/^https?:/.test(record.link)?'_blank':'_self';link.rel='noopener noreferrer';}
   $('pin-lightbox').showModal();
  }
  function render(records) {
@@ -17,7 +17,7 @@
    const view=document.createElement('button');view.type='button';view.className='pin-image';view.setAttribute('aria-label','Посмотреть: '+(record.title || 'изображение'));view.onclick=()=>show(record);
    const img=document.createElement('img');img.src=record.image;img.alt=record.title || 'Фрагмент работы';img.loading='lazy';view.append(img);card.append(view);
    if(record.title){const h=document.createElement('h2');h.textContent=record.title;card.append(h);}
-   if(record.link){const a=document.createElement('a');a.href=record.link;a.className='pin-project';a.textContent=record.link==='cases/tetk.html'?'Смотреть кейс ТЭТК ↗':'Смотреть кейс ↗';if(/^https?:/.test(record.link)){a.target='_blank';a.rel='noopener noreferrer';}card.append(a);}
+   if(record.link){const a=document.createElement('a');a.href=record.link;a.className='pin-project';a.innerHTML=record.link==='cases/tetk.html'?'Смотреть кейс ТЭТК <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>':'Смотреть кейс <svg class="ui-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>';if(/^https?:/.test(record.link)){a.target='_blank';a.rel='noopener noreferrer';}card.append(a);}
    grid.append(card);
   }
  }
