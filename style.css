@@ -629,3 +629,15 @@ body#top>.section-display-contacts{margin-top:var(--home-section-gap)}
 .gallery-page #gallery-status:empty{display:none}
 
 .case-photo-stack>.video-frame.case-video-visual-motion-frame{display:block;width:calc(100% - 1%);max-width:none;margin:0 .5%;border-radius:clamp(12px,2.5vw,48px);overflow:hidden;clip-path:inset(0 round clamp(12px,2.5vw,48px))}
+
+/* Shared loading and play controls for every video. */
+.video-controls{position:absolute;inset:0;display:grid;place-items:center;z-index:3;pointer-events:none}
+.video-play,.video-loading{width:56px;height:56px;box-sizing:border-box;border-radius:50%}
+.video-play{display:grid;place-items:center;padding:0;border:1px solid #ddd;background:rgba(255,255,255,.95);color:#111;cursor:pointer;pointer-events:auto;box-shadow:0 3px 18px #0002}
+.video-play svg{width:24px;height:24px;fill:currentColor;transform:translateX(1px)}
+.video-play:hover{background:#eee}
+.video-play:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.video-loading{border:3px solid #ffffff55;border-top-color:#fff;filter:drop-shadow(0 1px 2px #0007);animation:video-spinner .8s linear infinite}
+.hero-video-controls{inset:auto 1.25rem 1.25rem auto;width:56px;height:56px;z-index:4}
+@keyframes video-spinner{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.video-loading{animation:none}}
