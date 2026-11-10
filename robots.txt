@@ -1,0 +1,7 @@
+# Preview site: do not crawl pages or media.
+User-agent: *
+Disallow: /
+
+# Explicitly exclude all images, including text embedded in pictures.
+User-agent: Googlebot-Image
+Disallow: /
