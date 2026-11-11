@@ -657,3 +657,5 @@ body#top>.section-display-contacts{margin-top:var(--home-section-gap)}
 #work .card-meta .publication-tag{margin:0;white-space:nowrap;font-size:clamp(6px,2.7cqi,.7rem);padding:.3em .65em;flex-shrink:0}
 
 .case-unavailable{cursor:default}
+
+#stories>.home-stories-action{display:flex;justify-content:center;margin-top:2rem}

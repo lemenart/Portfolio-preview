@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="720" version="1.1" viewBox="0 0 1280 720" width="1280">
+  <defs/>
+  <rect fill="#FFFFFF" height="720" width="1280" x="0" y="0"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5px" text-anchor="start" x="56" y="53">ПРОФЕССИОНАЛЬНЫЕ ИСТОРИИ  /  03</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" text-anchor="start" x="56" y="102">Как устроено общее пространство в Figma</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="56" y="135">Единая структура проекта позволяет продолжить работу без поиска автора.</text>
+  <line stroke="#DFE5EA" stroke-width="1.5" x1="56" x2="1224" y1="162" y2="162"/>
+  <line stroke="#DFE5EA" stroke-width="1" x1="56" x2="1224" y1="657" y2="657"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start" x="56" y="685">Имена проектов и задач условные; показана логика системы по внутренним материалам.</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="end" x="1224" y="685">03 / 10</text>
+  <rect fill="#FAFBFC" height="425" opacity="1" rx="14" ry="14" stroke="#DFE5EA" stroke-width="1.5" width="626" x="56" y="195"/>
+  <rect fill="#F0F3F6" height="48" opacity="1" rx="10" ry="10" width="589" x="75" y="214"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="98" y="245">▦   Проект / Рабочее пространство</text>
+  <rect fill="white" height="68" opacity="1" rx="9" ry="9" stroke="#DFE5EA" stroke-width="1" width="588" x="76" y="284"/>
+  <rect fill="#F5F7F9" height="39" opacity="1" rx="8" ry="8" width="39" x="90" y="298"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="109.5" y="323">00</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" x="147" y="311">Обложка</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start" x="147" y="332">Только титульная страница</text>
+  <rect fill="white" height="68" opacity="1" rx="9" ry="9" stroke="#DFE5EA" stroke-width="1" width="588" x="76" y="360"/>
+  <rect fill="#EDF2FA" height="39" opacity="1" rx="8" ry="8" width="39" x="90" y="374"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="109.5" y="399">01</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" x="147" y="387">Эталонные носители</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start" x="147" y="408">Утверждённые примеры</text>
+  <rect fill="white" height="68" opacity="1" rx="9" ry="9" stroke="#DFE5EA" stroke-width="1" width="588" x="76" y="436"/>
+  <rect fill="#E9F5F0" height="39" opacity="1" rx="8" ry="8" width="39" x="90" y="450"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="109.5" y="475">02</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" x="147" y="463">Документация</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start" x="147" y="484">Инструкции и принципы</text>
+  <rect fill="white" height="68" opacity="1" rx="9" ry="9" stroke="#DFE5EA" stroke-width="1" width="588" x="76" y="512"/>
+  <rect fill="#F8F2E8" height="39" opacity="1" rx="8" ry="8" width="39" x="90" y="526"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="109.5" y="551">03</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" x="147" y="539">Рабочие страницы</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start" x="147" y="560">Задача · дата · автор</text>
+  <rect fill="#EDF2FA" height="32" opacity="1" rx="8" ry="8" width="158" x="97" y="601"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="176.0" y="622">Пост · 10.02.26</text>
+  <rect fill="#E9F5F0" height="32" opacity="1" rx="8" ry="8" width="174" x="266" y="601"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="353.0" y="622">Баннер · 12.02.26</text>
+  <line stroke="#A4AFBA" stroke-width="2" x1="694" x2="744" y1="409" y2="409"/>
+  <path d="M 735.98,413.08 L 744,409 L 735.98,404.92" fill="none" opacity="1" stroke="#A4AFBA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#EDF2FA" height="111" opacity="1" rx="13" ry="13" width="462" x="762" y="219"/>
+  <text fill="#587AB9" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="785" y="250">ОРИЕНТИР</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="785" y="291">Название проекта + дата</text>
+  <line stroke="#A4AFBA" stroke-width="2" x1="995" x2="995" y1="333" y2="352"/>
+  <path d="M 990.92,343.98 L 995,352 L 999.08,343.98" fill="none" opacity="1" stroke="#A4AFBA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#F1EFF8" height="111" opacity="1" rx="13" ry="13" width="462" x="762" y="360"/>
+  <text fill="#8475B4" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="785" y="391">ДОСТУП</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="785" y="432">Открытие общего исходника</text>
+  <line stroke="#A4AFBA" stroke-width="2" x1="995" x2="995" y1="474" y2="493"/>
+  <path d="M 990.92,484.98 L 995,493 L 999.08,484.98" fill="none" opacity="1" stroke="#A4AFBA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#E9F5F0" height="111" opacity="1" rx="13" ry="13" width="462" x="762" y="501"/>
+  <text fill="#398D7B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="785" y="532">ПЕРЕДАЧА</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="785" y="573">Другой дизайнер продолжает</text>
+</svg>

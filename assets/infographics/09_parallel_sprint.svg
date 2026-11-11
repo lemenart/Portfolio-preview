@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="720" version="1.1" viewBox="0 0 1280 720" width="1280">
+  <defs/>
+  <rect fill="#FFFFFF" height="720" width="1280" x="0" y="0"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5px" text-anchor="start" x="56" y="53">ПРОФЕССИОНАЛЬНЫЕ ИСТОРИИ  /  09</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" text-anchor="start" x="56" y="102">Семидневный спринт: два параллельных потока</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="56" y="135">Исследования поступают поэтапно, а визуальные гипотезы развиваются одновременно.</text>
+  <line stroke="#DFE5EA" stroke-width="1.5" x1="56" x2="1224" y1="162" y2="162"/>
+  <line stroke="#DFE5EA" stroke-width="1" x1="56" x2="1224" y1="657" y2="657"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start" x="56" y="685">Даты фаз схематичны; первые отчёты поступали примерно на второй–третий день.</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="end" x="1224" y="685">09 / 10</text>
+  <rect fill="#F5F7F9" height="45" opacity="1" rx="8" ry="8" width="148" x="56" y="204"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="130" y="232">День 1</text>
+  <rect fill="#F5F7F9" height="45" opacity="1" rx="8" ry="8" width="148" x="222" y="204"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="296" y="232">День 2</text>
+  <rect fill="#F5F7F9" height="45" opacity="1" rx="8" ry="8" width="148" x="388" y="204"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="462" y="232">День 3</text>
+  <rect fill="#F5F7F9" height="45" opacity="1" rx="8" ry="8" width="148" x="554" y="204"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="628" y="232">День 4</text>
+  <rect fill="#F5F7F9" height="45" opacity="1" rx="8" ry="8" width="148" x="720" y="204"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="794" y="232">День 5</text>
+  <rect fill="#F5F7F9" height="45" opacity="1" rx="8" ry="8" width="148" x="886" y="204"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="960" y="232">День 6</text>
+  <rect fill="#F5F7F9" height="45" opacity="1" rx="8" ry="8" width="148" x="1052" y="204"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="1126" y="232">День 7</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="56" y="293">АНАЛИТИКА  /  HR  /  МАРКЕТИНГ</text>
+  <rect fill="#EDF2FA" height="78" opacity="1" rx="11" ry="11" width="480" x="56" y="307"/>
+  <rect fill="#EDF2FA" height="78" opacity="1" rx="11" ry="11" width="675" x="549" y="307"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" x="75" y="352">Сбор данных и первые отчёты</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" x="568" y="352">Уточнение требований и выводов</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="56" y="434">ДИЗАЙН-КОМАНДА</text>
+  <rect fill="#E9F5F0" height="78" opacity="1" rx="11" ry="11" width="480" x="56" y="448"/>
+  <rect fill="#E9F5F0" height="78" opacity="1" rx="11" ry="11" width="675" x="549" y="448"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" x="75" y="494">Стайлборды и визуальный поиск</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" x="568" y="494">Развитие концепций и правил адаптации</text>
+  <rect fill="#F6F7FA" height="69" opacity="1" rx="10" ry="10" width="1168" x="56" y="556"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" x="81" y="584">ТРИ СЛОЯ ВИЗУАЛЬНОЙ СИСТЕМЫ</text>
+  <rect fill="#EDF2FA" height="32" opacity="1" rx="8" ry="8" width="197" x="507" y="572"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="605.5" y="593">Якорный</text>
+  <rect fill="#E9F5F0" height="32" opacity="1" rx="8" ry="8" width="197" x="732" y="572"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="830.5" y="593">Адаптивный</text>
+  <rect fill="#F1EFF8" height="32" opacity="1" rx="8" ry="8" width="197" x="957" y="572"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="1055.5" y="593">Ситуативный</text>
+</svg>

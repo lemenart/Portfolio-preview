@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="720" version="1.1" viewBox="0 0 1280 720" width="1280">
+  <defs/>
+  <rect fill="#FFFFFF" height="720" width="1280" x="0" y="0"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5px" text-anchor="start" x="56" y="53">ПРОФЕССИОНАЛЬНЫЕ ИСТОРИИ  /  05</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" text-anchor="start" x="56" y="102">Один бренд-портал — разные сценарии</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="56" y="135">Структура документации распределена по задачам и компетенциям пользователей.</text>
+  <line stroke="#DFE5EA" stroke-width="1.5" x1="56" x2="1224" y1="162" y2="162"/>
+  <line stroke="#DFE5EA" stroke-width="1" x1="56" x2="1224" y1="657" y2="657"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start" x="56" y="685">21 / 17 / 4 — структура содержания в отчётном периоде, не статистика посещаемости.</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="end" x="1224" y="685">05 / 10</text>
+  <rect fill="#F5F7F9" height="124" opacity="1" rx="14" ry="14" width="373" x="56" y="194"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" text-anchor="start" x="78" y="256">21</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="198" y="254">страница документации</text>
+  <rect fill="#EDF2FA" height="124" opacity="1" rx="14" ry="14" width="373" x="454" y="194"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" text-anchor="start" x="476" y="256">17</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="596" y="254">подготовлены полностью</text>
+  <rect fill="#E9F5F0" height="124" opacity="1" rx="14" ry="14" width="373" x="852" y="194"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" text-anchor="start" x="874" y="256">4</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="994" y="254">разработаны совместно</text>
+  <rect fill="#EDF0F3" height="10" opacity="1" rx="4" ry="4" width="926" x="56" y="336"/>
+  <rect fill="#587AB9" height="10" opacity="1" rx="4" ry="4" width="749" x="56" y="336"/>
+  <rect fill="#398D7B" height="10" opacity="1" rx="4" ry="4" width="177" x="805" y="336"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="56" y="388">СЦЕНАРИИ ИСПОЛЬЗОВАНИЯ</text>
+  <rect fill="#EDF2FA" height="174" opacity="1" rx="12" ry="12" width="372" x="56" y="410"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="77" y="439">СПЕЦИАЛИСТ</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" x="77" y="477">Полный брендбук</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="77" y="516">Сетки, шрифты и графика</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="77" y="543">Правила и ограничения</text>
+  <rect fill="#E9F5F0" height="174" opacity="1" rx="12" ry="12" width="372" x="454" y="410"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="475" y="439">СОТРУДНИК</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" x="475" y="477">Быстрые материалы</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="475" y="516">Готовые файлы и шаблоны</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="475" y="543">Типовые носители</text>
+  <rect fill="#F1EFF8" height="174" opacity="1" rx="12" ry="12" width="372" x="852" y="410"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="873" y="439">ПОДРЯДЧИК</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" x="873" y="477">Регламенты</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="873" y="516">Инструкции и стандарты</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="873" y="543">Передача в производство</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" text-anchor="start" x="57" y="624">Принцип модульности иконки:  ОСНОВА   +   УТОЧНЯЮЩИЙ АТРИБУТ   →   ВАРИАНТ</text>
+</svg>
