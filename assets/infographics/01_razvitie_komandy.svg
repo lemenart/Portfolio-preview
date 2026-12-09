@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="720" version="1.1" viewBox="0 0 1280 720" width="1280">
+  <defs/>
+  <rect fill="#FFFFFF" height="720" width="1280" x="0" y="0"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5px" text-anchor="start" x="56" y="53">ПРОФЕССИОНАЛЬНЫЕ ИСТОРИИ  /  01</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" text-anchor="start" x="56" y="102">Рост компетенций и самостоятельности</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="56" y="135">Две траектории развития сотрудников и постепенная передача полномочий.</text>
+  <line stroke="#DFE5EA" stroke-width="1.5" x1="56" x2="1224" y1="162" y2="162"/>
+  <line stroke="#DFE5EA" stroke-width="1" x1="56" x2="1224" y1="657" y2="657"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start" x="56" y="685">Иллюстрация процессов, не численная оценка компетенций сотрудников.</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="end" x="1224" y="685">01 / 10</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="62" y="204">ИНДИВИДУАЛЬНЫЕ ТРАЕКТОРИИ</text>
+  <rect fill="#EDF2FA" height="194" opacity="1" rx="16" ry="16" width="571" x="56" y="222"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" x="81" y="257">Специалист А</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="81" y="282">От веб-дизайна к бренд-коммуникациям</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="81" y="318">Сильная исходная компетенция — digital</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="81" y="343">Новые задачи — брендинг и коммуникации</text>
+  <rect fill="#EDF2FA" height="32" opacity="1" rx="8" ry="8" width="90" x="81" y="361"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="126.0" y="382">WEB</text>
+  <rect fill="#EDF2FA" height="32" opacity="1" rx="8" ry="8" width="100" x="180" y="361"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="230.0" y="382">БРЕНД</text>
+  <rect fill="#EDF2FA" height="32" opacity="1" rx="8" ry="8" width="174" x="289" y="361"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="376.0" y="382">КОММУНИКАЦИИ</text>
+  <rect fill="#E9F5F0" height="194" opacity="1" rx="16" ry="16" width="571" x="653" y="222"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" x="678" y="257">Специалист Б</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="678" y="282">От выразительного визуала к системе</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="678" y="318">Сильная исходная компетенция — визуал</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="678" y="343">Развитие инструментов и системного подхода</text>
+  <rect fill="#E9F5F0" height="32" opacity="1" rx="8" ry="8" width="90" x="678" y="361"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="723.0" y="382">ВИЗУАЛ</text>
+  <rect fill="#E9F5F0" height="32" opacity="1" rx="8" ry="8" width="100" x="777" y="361"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="827.0" y="382">FIGMA</text>
+  <rect fill="#E9F5F0" height="32" opacity="1" rx="8" ry="8" width="174" x="886" y="361"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="973.0" y="382">МАСШТАБИРОВАНИЕ</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="62" y="462">ПОЭТАПНОЕ ДЕЛЕГИРОВАНИЕ</text>
+  <rect fill="#F5F7F9" height="135" opacity="1" rx="13" ry="13" width="272" x="56" y="480"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" x="74" y="507">01</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="74" y="545">Ведёт руководитель</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="74" y="570">сложные переговоры</text>
+  <line stroke="#A4AFBA" stroke-width="2" x1="331" x2="352" y1="548" y2="548"/>
+  <path d="M 343.98,552.08 L 352,548 L 343.98,543.92" fill="none" opacity="1" stroke="#A4AFBA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#EDF2FA" height="135" opacity="1" rx="13" ry="13" width="272" x="354" y="480"/>
+  <text fill="#587AB9" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" x="372" y="507">02</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="372" y="545">Работают совместно</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="372" y="570">обсуждение решений</text>
+  <line stroke="#A4AFBA" stroke-width="2" x1="629" x2="650" y1="548" y2="548"/>
+  <path d="M 641.98,552.08 L 650,548 L 641.98,543.92" fill="none" opacity="1" stroke="#A4AFBA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#F1EFF8" height="135" opacity="1" rx="13" ry="13" width="272" x="652" y="480"/>
+  <text fill="#8475B4" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" x="670" y="507">03</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="670" y="545">Ведёт дизайнер</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="670" y="570">ведение проекта</text>
+  <line stroke="#A4AFBA" stroke-width="2" x1="927" x2="948" y1="548" y2="548"/>
+  <path d="M 939.98,552.08 L 948,548 L 939.98,543.92" fill="none" opacity="1" stroke="#A4AFBA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#E9F5F0" height="135" opacity="1" rx="13" ry="13" width="272" x="950" y="480"/>
+  <text fill="#398D7B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start" x="968" y="507">04</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="968" y="545">Точечная поддержка</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="968" y="570">по необходимости</text>
+</svg>

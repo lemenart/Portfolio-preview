@@ -1,17 +1,53 @@
-window.GallerySeeds = [
+window.GallerySeeds=[
   {
-    "id": "vehicle-map",
-    "title": "Карта загрязнения автомобиля",
-    "link": "cases/alga.html",
-    "image": "assets/gallery/vehicle-map.webp",
-    "createdAt": 1794139200000
+    "id": "polytech-career-poster",
+    "title": "Политех — рекламные постеры",
+    "link": "cases/polytech.html",
+    "image": "assets/gallery/polytech-campaign-1.webp",
+    "additionalImages": [
+      "assets/gallery/polytech-campaign-2.webp",
+      "assets/gallery/polytech-campaign-3.webp",
+      "assets/gallery/polytech-campaign-4.webp"
+    ],
+    "createdAt": 1794139200015
   },
   {
-    "id": "project-structure",
-    "title": "Организация проектов в Figma",
-    "link": "",
-    "image": "assets/gallery/project-structure.webp",
-    "createdAt": 1794139200001
+    "id": "brand-wallpaper-blue",
+    "title": "Бренд-система (корп обои)",
+    "link": "cases/brand.html",
+    "image": "assets/gallery/brand-wallpaper-blue.webp",
+    "additionalImages": [
+      "assets/gallery/brand-wallpaper-pink.webp"
+    ],
+    "createdAt": 1794139200014
+  },
+  {
+    "id": "brand-blue-graphic",
+    "title": "Бренд-система (корп обои)",
+    "link": "cases/brand.html",
+    "image": "assets/gallery/brand-blue-graphic.webp",
+    "createdAt": 1794139200012
+  },
+  {
+    "id": "alga-vehicle-poster",
+    "title": "Alga — постер с брендированием автомобиля",
+    "link": "cases/alga.html",
+    "image": "assets/gallery/alga-vehicle-poster.webp",
+    "createdAt": 1794139200011
+  },
+  {
+    "id": "tetk-early-home",
+    "title": "ТЭТК — ранний набросок главной страницы",
+    "link": "cases/tetk.html",
+    "image": "assets/gallery/tetk-early-home.webp",
+    "createdAt": 1794139200010
+  },
+  {
+    "id": "tetk-early-admissions",
+    "title": "ТЭТК — ранний набросок формы приёмной комиссии",
+    "link": "cases/tetk.html",
+    "image": "assets/gallery/tetk-early-admissions.webp",
+    "createdAt": 1794139200009
   },
   {
     "id": "tetk-poster-20261108",
@@ -21,25 +57,11 @@ window.GallerySeeds = [
     "createdAt": 1794139200002
   },
   {
-    "id": "tetk-backpack",
-    "title": "ТЭТК — рюкзак",
-    "link": "cases/tetk.html",
-    "image": "assets/gallery/tetk-backpack.webp",
-    "createdAt": 1794139200003
-  },
-  {
     "id": "brand-presentation",
     "title": "Бренд-система — презентация",
     "link": "cases/brand.html",
     "image": "assets/gallery/brand-presentation.webp",
     "createdAt": 1794139200004
-  },
-  {
-    "id": "brand-poster",
-    "title": "Промышленная экосистема — постер",
-    "link": "cases/brand.html",
-    "image": "assets/gallery/brand-poster.webp",
-    "createdAt": 1794139200005
   },
   {
     "id": "tetk-website",

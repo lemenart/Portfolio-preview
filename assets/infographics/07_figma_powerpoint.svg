@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="720" version="1.1" viewBox="0 0 1280 720" width="1280">
+  <defs/>
+  <rect fill="#FFFFFF" height="720" width="1280" x="0" y="0"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5px" text-anchor="start" x="56" y="53">ПРОФЕССИОНАЛЬНЫЕ ИСТОРИИ  /  07</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" text-anchor="start" x="56" y="102">Одна презентационная система — две среды</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="56" y="135">Единые правила, разный уровень редактирования для дизайнеров и сотрудников.</text>
+  <line stroke="#DFE5EA" stroke-width="1.5" x1="56" x2="1224" y1="162" y2="162"/>
+  <line stroke="#DFE5EA" stroke-width="1" x1="56" x2="1224" y1="657" y2="657"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start" x="56" y="685">Слайды условные. Схема не обозначает автоматическую синхронизацию Figma и PowerPoint.</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="end" x="1224" y="685">07 / 10</text>
+  <rect fill="#EDF2FA" height="330" opacity="1" rx="14" ry="14" width="548" x="56" y="190"/>
+  <rect fill="white" height="252" opacity="1" rx="9" ry="9" stroke="#DFE5EA" stroke-width="1.5" width="508" x="76" y="211"/>
+  <rect fill="#F4F6F8" height="36" opacity="1" rx="9" ry="9" width="508" x="76" y="211"/>
+  <circle cx="98" cy="228" fill="#C7D0D7" r="4"/>
+  <circle cx="114" cy="228" fill="#CBD6DE" r="4"/>
+  <circle cx="130" cy="228" fill="#CCD7E0" r="4"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" x="85" y="491">Figma</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start" x="85" y="514">Компоненты, библиотеки и работа дизайнеров</text>
+  <rect fill="#354558" height="18" opacity="1" rx="3" ry="3" width="318" x="106" y="273"/>
+  <rect fill="#E0E6EC" height="7" opacity="1" rx="3" ry="3" width="240" x="106" y="306"/>
+  <rect fill="#E0E6EC" height="7" opacity="1" rx="3" ry="3" width="289" x="106" y="320"/>
+  <rect fill="#EAF0F9" height="81" opacity="1" rx="6" ry="6" width="438" x="106" y="353"/>
+  <path d="M 331 360 L386 426 L276 426 Z" fill="#DCE6F5" opacity="1" stroke="#587AB9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#E9F5F0" height="330" opacity="1" rx="14" ry="14" width="548" x="676" y="190"/>
+  <rect fill="white" height="252" opacity="1" rx="9" ry="9" stroke="#DFE5EA" stroke-width="1.5" width="508" x="696" y="211"/>
+  <rect fill="#F4F6F8" height="36" opacity="1" rx="9" ry="9" width="508" x="696" y="211"/>
+  <circle cx="718" cy="228" fill="#C7D0D7" r="4"/>
+  <circle cx="734" cy="228" fill="#CBD6DE" r="4"/>
+  <circle cx="750" cy="228" fill="#CCD7E0" r="4"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" x="705" y="491">PowerPoint</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="start" x="705" y="514">Редактируемые шаблоны для сотрудников</text>
+  <rect fill="#354558" height="18" opacity="1" rx="3" ry="3" width="318" x="726" y="273"/>
+  <rect fill="#E0E6EC" height="7" opacity="1" rx="3" ry="3" width="240" x="726" y="306"/>
+  <rect fill="#E0E6EC" height="7" opacity="1" rx="3" ry="3" width="289" x="726" y="320"/>
+  <rect fill="#EAF0F9" height="81" opacity="1" rx="6" ry="6" width="438" x="726" y="353"/>
+  <path d="M 951 360 L1006 426 L896 426 Z" fill="#DCE6F5" opacity="1" stroke="#587AB9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#F6F8FA" height="62" opacity="1" rx="12" ry="12" width="1020" x="130" y="558"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" text-anchor="middle" x="640" y="585">Сетка     ·     Типографика     ·     Композиция     ·     Таблицы     ·     Графика</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" x="640" y="605">Общие принципы сохраняют согласованность результата</text>
+</svg>

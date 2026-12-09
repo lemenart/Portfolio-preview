@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="720" version="1.1" viewBox="0 0 1280 720" width="1280">
+  <defs/>
+  <rect fill="#FFFFFF" height="720" width="1280" x="0" y="0"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5px" text-anchor="start" x="56" y="53">ПРОФЕССИОНАЛЬНЫЕ ИСТОРИИ  /  04</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" text-anchor="start" x="56" y="102">Бренд-актив как воспроизводимый принцип</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="56" y="135">Форма получает значение через правила композиции и масштабирование.</text>
+  <line stroke="#DFE5EA" stroke-width="1.5" x1="56" x2="1224" y1="162" y2="162"/>
+  <line stroke="#DFE5EA" stroke-width="1" x1="56" x2="1224" y1="657" y2="657"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start" x="56" y="685">Иллюстративная архитектура: в финале — заменить примерами реальных разрешённых носителей.</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="end" x="1224" y="685">04 / 10</text>
+  <rect fill="#EDF2FA" height="116" opacity="1" rx="13" ry="13" width="314" x="56" y="207"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="76" y="250">DIGITAL</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="76" y="283">Интерфейсы · соцсети</text>
+  <rect fill="#E9F5F0" height="116" opacity="1" rx="13" ry="13" width="314" x="910" y="207"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="930" y="250">СРЕДА</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="930" y="283">Навигация · транспорт</text>
+  <rect fill="#F1EFF8" height="116" opacity="1" rx="13" ry="13" width="314" x="56" y="462"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="76" y="505">КОММУНИКАЦИИ</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="76" y="538">Реклама · презентации</text>
+  <rect fill="#F8F2E8" height="116" opacity="1" rx="13" ry="13" width="314" x="910" y="462"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" x="930" y="505">СУББРЕНДЫ</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start" x="930" y="538">Управляемая вариативность</text>
+  <line stroke="#C7D0DA" stroke-width="2" x1="525" x2="370" y1="326" y2="265"/>
+  <line stroke="#C7D0DA" stroke-width="2" x1="755" x2="910" y1="326" y2="265"/>
+  <line stroke="#C7D0DA" stroke-width="2" x1="525" x2="370" y1="438" y2="520"/>
+  <line stroke="#C7D0DA" stroke-width="2" x1="755" x2="910" y1="438" y2="520"/>
+  <circle cx="640" cy="382" fill="#F6F8FC" r="126" stroke="#DFE5EA" stroke-width="2"/>
+  <path d="M640 295 L723 448 L557 448 Z" fill="#DFE9F8" opacity="1" stroke="#587AB9" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M640 340 L688 426 L592 426 Z" fill="none" opacity="1" stroke="#587AB9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle" x="640" y="481">ОБЩИЙ ВИЗУАЛЬНЫЙ ПРИНЦИП</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="57" y="610">ЛОГИКА:   ИССЛЕДОВАНИЕ  →  ГИПОТЕЗА  →  ПРОТОТИП  →  ПРАВИЛА  →  МАСШТАБИРОВАНИЕ</text>
+</svg>

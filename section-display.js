@@ -30,14 +30,17 @@
     if(!box)box=glyph.getBBox();
     if(!box.width||!box.height)continue;
     svg.setAttribute('viewBox',[box.x,box.y,box.width,box.height].join(' '));
-    svg.setAttribute('preserveAspectRatio','xMinYMin meet');
     svg.style.aspectRatio=box.width+' / '+box.height;
-    svg.style.height=title.clientWidth*box.height/box.width+'px';
+    // Short translations should fill the width without becoming disproportionately tall.
+    const naturalHeight = title.clientWidth * box.height / box.width;
+    const height = document.documentElement.lang === 'en' ? Math.min(naturalHeight, title.clientWidth * .24) : naturalHeight;
+    svg.setAttribute('preserveAspectRatio', height < naturalHeight ? 'none' : 'xMinYMin meet');
+    svg.style.height=height+'px';
    }
    const overlap=title.lastElementChild.getBoundingClientRect().height*.2+'px';
    title.style.setProperty('--title-overlap',overlap);
    if(!title.classList.contains('section-display-contacts')&&title.nextElementSibling)title.nextElementSibling.style.setProperty('--section-overlap',overlap);
   }
  }
- fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit);
+ fit();addEventListener('resize',fit);window.addEventListener('portfolio-language-change',fit);if(document.fonts)document.fonts.ready.then(fit);
 })();

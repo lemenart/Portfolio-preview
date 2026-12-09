@@ -9,12 +9,12 @@
   const w=Number(video.getAttribute('width')),h=Number(video.getAttribute('height'));
   if(w>0&&h>0)frame.style.setProperty('--video-ratio',w+' / '+h);
   const poster=video.getAttribute('poster')||video.dataset.poster;
-  if(poster){video.poster=poster;const image=document.createElement('img');image.src=poster;image.alt='';image.className='video-fallback';image.setAttribute('aria-hidden','true');frame.append(image);}
+  if(poster){video.poster=poster;const image=document.createElement('img');window.applyPortfolioImageSizes?.(image,poster,'100vw');image.src=poster;image.alt='';image.className='video-fallback';image.setAttribute('aria-hidden','true');frame.append(image);}
   const state={video,frame,automatic:video.autoplay,wanted:video.autoplay,visible:false,failed:false,blocked:false,pending:false,managedPauses:0};
   states.set(video,state);players.add(state);
   const controls=document.createElement('div');controls.className='video-controls'+(hero?' hero-video-controls':'');
-  const loading=document.createElement('span');loading.className='video-loading';loading.setAttribute('role','status');loading.setAttribute('aria-label','Видео загружается');loading.hidden=true;
-  const play=document.createElement('button');play.type='button';play.className='video-play';play.setAttribute('aria-label','Воспроизвести видео');play.hidden=true;
+  const loading=document.createElement('span');loading.className='video-loading';loading.setAttribute('role','status');loading.setAttribute('aria-label',window.portfolioText('Видео загружается'));loading.hidden=true;
+  const play=document.createElement('button');play.type='button';play.className='video-play';play.setAttribute('aria-label',window.portfolioText('Воспроизвести видео'));play.hidden=true;
   play.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 11 7-11 7z"/></svg>';
   controls.append(loading,play);(hero?frame.parentNode:frame).append(controls);
   let loadingTimer;
@@ -22,7 +22,7 @@
    const playing=!video.paused&&!video.ended&&video.readyState>=3;
    loading.hidden=!busy||state.blocked||state.failed||!state.visible;
    play.hidden=playing||!state.visible||!loading.hidden;
-   play.setAttribute('aria-label',state.failed?'Повторить загрузку видео':'Воспроизвести видео');
+   play.setAttribute('aria-label',state.failed?window.portfolioText('Повторить загрузку видео'):window.portfolioText('Воспроизвести видео'));
   }
   function stopLoading(){clearTimeout(loadingTimer);ui();}
   function showLoading(){ui(true);clearTimeout(loadingTimer);loadingTimer=setTimeout(()=>ui(),8000);}

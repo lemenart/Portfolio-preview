@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="720" version="1.1" viewBox="0 0 1280 720" width="1280">
+  <defs/>
+  <rect fill="#FFFFFF" height="720" width="1280" x="0" y="0"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5px" text-anchor="start" x="56" y="53">ПРОФЕССИОНАЛЬНЫЕ ИСТОРИИ  /  02</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" text-anchor="start" x="56" y="102">Матрица ответственности в коммуникации</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="56" y="135">Обсуждение задачи совместное — полномочия сторон различаются.</text>
+  <line stroke="#DFE5EA" stroke-width="1.5" x1="56" x2="1224" y1="162" y2="162"/>
+  <line stroke="#DFE5EA" stroke-width="1" x1="56" x2="1224" y1="657" y2="657"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start" x="56" y="685">Примеры замечаний вымышленные; реальные переписки и внутренние конфликты не воспроизводятся.</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="end" x="1224" y="685">02 / 10</text>
+  <rect fill="#EDF2FA" height="211" opacity="1" rx="14" ry="14" width="373" x="56" y="197"/>
+  <text fill="#587AB9" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="78" y="228">ЗАКАЗЧИК</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" x="78" y="267">Задача и содержание</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="78" y="309">Цель и аудитория</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="78" y="339">Содержание и факты</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="78" y="369">Ограничения</text>
+  <line stroke="#A4AFBA" stroke-width="2" x1="242" x2="242" y1="420" y2="453"/>
+  <path d="M 237.92,444.98 L 242,453 L 246.08,444.98" fill="none" opacity="1" stroke="#A4AFBA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#E9F5F0" height="211" opacity="1" rx="14" ry="14" width="373" x="454" y="197"/>
+  <text fill="#398D7B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="476" y="228">ДИЗАЙН-КОМАНДА</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" x="476" y="267">Визуальное решение</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="476" y="309">Композиция и читаемость</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="476" y="339">Применение айдентики</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="476" y="369">Адаптация носителей</text>
+  <line stroke="#A4AFBA" stroke-width="2" x1="640" x2="640" y1="420" y2="453"/>
+  <path d="M 635.92,444.98 L 640,453 L 644.08,444.98" fill="none" opacity="1" stroke="#A4AFBA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#F1EFF8" height="211" opacity="1" rx="14" ry="14" width="373" x="852" y="197"/>
+  <text fill="#8475B4" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="874" y="228">СОВМЕСТНО</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" x="874" y="267">Критерии результата</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="874" y="309">Приоритеты</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="874" y="339">Уточнение требований</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="874" y="369">Компромиссы</text>
+  <line stroke="#A4AFBA" stroke-width="2" x1="1038" x2="1038" y1="420" y2="453"/>
+  <path d="M 1033.92,444.98 L 1038,453 L 1042.08,444.98" fill="none" opacity="1" stroke="#A4AFBA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#F5F7F9" height="89" opacity="1" rx="14" ry="14" width="864" x="208" y="468"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" x="640" y="505">Обоснованное решение в рамках бренд-системы</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="640" y="534">Регламент  ·  Шаблон ТЗ  ·  Понятный порядок обратной связи</text>
+  <rect fill="#FAEEF2" height="57" opacity="1" rx="10" ry="10" width="566" x="56" y="576"/>
+  <rect fill="#E9F5F0" height="57" opacity="1" rx="10" ry="10" width="582" x="642" y="576"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" text-anchor="start" x="74" y="612">Было: «Мне не нравится — переделайте»</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" text-anchor="start" x="660" y="612">Стало: «На этом носителе недостаточен контраст»</text>
+</svg>

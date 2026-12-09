@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="720" version="1.1" viewBox="0 0 1280 720" width="1280">
+  <defs/>
+  <rect fill="#FFFFFF" height="720" width="1280" x="0" y="0"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5px" text-anchor="start" x="56" y="53">ПРОФЕССИОНАЛЬНЫЕ ИСТОРИИ  /  08</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" text-anchor="start" x="56" y="102">Проверка брендирования в эксплуатации</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="56" y="135">Реальные условия использования важнее идеального мокапа.</text>
+  <line stroke="#DFE5EA" stroke-width="1.5" x1="56" x2="1224" y1="162" y2="162"/>
+  <line stroke="#DFE5EA" stroke-width="1" x1="56" x2="1224" y1="657" y2="657"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start" x="56" y="685">Зоны нанесены условно: это карта вопросов для исследования, не результаты измерений.</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="end" x="1224" y="685">08 / 10</text>
+  <rect fill="#F8FAFB" height="322" opacity="1" rx="14" ry="14" width="1168" x="56" y="188"/>
+  <line stroke="#CBD4DC" stroke-width="2" x1="119" x2="1147" y1="451" y2="451"/>
+  <path d="M177 402 L194 344 Q206 329 252 329 L378 327 L453 250 Q475 229 524 229 L720 229 Q765 229 792 268 L847 328 L954 338 Q992 347 1003 382 L1000 419 L963 430 L216 430 L178 416 Z" fill="white" opacity="1" stroke="#6B7B89" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <path d="M408 327 L466 263 Q479 246 523 246 L596 246 L596 327 Z" fill="#E8EFF6" opacity="1" stroke="#9EB3C3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <path d="M613 246 L720 246 Q751 246 774 283 L804 327 L613 327 Z" fill="#E8EFF6" opacity="1" stroke="#9EB3C3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <line stroke="#BDCAD3" stroke-width="1.5" x1="612" x2="612" y1="328" y2="424"/>
+  <line stroke="#BDCAD3" stroke-width="1.5" x1="402" x2="402" y1="337" y2="426"/>
+  <circle cx="327" cy="430" fill="#2D3945" r="56"/>
+  <circle cx="327" cy="430" fill="#BBC7D0" r="26"/>
+  <circle cx="851" cy="430" fill="#2D3945" r="56"/>
+  <circle cx="851" cy="430" fill="#BBC7D0" r="26"/>
+  <rect fill="#587AB9" height="37" opacity="0.8" rx="7" ry="7" width="152" x="470" y="343"/>
+  <text fill="white" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" x="546" y="369">БРЕНД</text>
+  <path d="M403 389 L655 389 L658 427 L399 424 Z" fill="#D8AF7A" opacity="0.25" stroke="#B48549" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.7"/>
+  <path d="M659 386 L810 390 L814 427 L658 425 Z" fill="#D8AF7A" opacity="0.25" stroke="#B48549" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.7"/>
+  <path d="M214 385 L264 374 L268 421 L193 413 Z" fill="#D8AF7A" opacity="0.25" stroke="#B48549" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.7"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="70" y="218">УСЛОВНЫЕ ЗОНЫ ДЛЯ ПРОВЕРКИ</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="56" y="555">ПРОЦЕСС ИССЛЕДОВАНИЯ</text>
+  <rect fill="#EDF2FA" height="61" opacity="1" rx="10" ry="10" width="373" x="56" y="573"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="242" y="610">Фотофиксация автомобилей</text>
+  <line stroke="#A4AFBA" stroke-width="2" x1="432" x2="452" y1="605" y2="605"/>
+  <path d="M 443.98,609.08 L 452,605 L 443.98,600.92" fill="none" opacity="1" stroke="#A4AFBA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#F8F2E8" height="61" opacity="1" rx="10" ry="10" width="373" x="454" y="573"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="640" y="610">Анализ условий</text>
+  <line stroke="#A4AFBA" stroke-width="2" x1="830" x2="850" y1="605" y2="605"/>
+  <path d="M 841.98,609.08 L 850,605 L 841.98,600.92" fill="none" opacity="1" stroke="#A4AFBA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#E9F5F0" height="61" opacity="1" rx="10" ry="10" width="373" x="852" y="573"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="1038" y="610">Корректировка композиции</text>
+</svg>

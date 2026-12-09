@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="720" version="1.1" viewBox="0 0 1280 720" width="1280">
+  <defs/>
+  <rect fill="#FFFFFF" height="720" width="1280" x="0" y="0"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5px" text-anchor="start" x="56" y="53">ПРОФЕССИОНАЛЬНЫЕ ИСТОРИИ  /  10</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" text-anchor="start" x="56" y="102">От готового ТЗ к совместному поиску решения</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="56" y="135">Маркетинг, аналитика и дизайн включаются в формулирование гипотез.</text>
+  <line stroke="#DFE5EA" stroke-width="1.5" x1="56" x2="1224" y1="162" y2="162"/>
+  <line stroke="#DFE5EA" stroke-width="1" x1="56" x2="1224" y1="657" y2="657"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start" x="56" y="685">Схема описывает изменение подхода, а не измеренный рост маркетинговых метрик.</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="end" x="1224" y="685">10 / 10</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="56" y="205">ПРЕЖНЯЯ МОДЕЛЬ  /  ЛИНЕЙНАЯ</text>
+  <rect fill="#F5F7F9" height="84" opacity="1" rx="11" ry="11" width="269" x="56" y="220"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" x="190" y="270">Маркетинг</text>
+  <line stroke="#A4AFBA" stroke-width="2" x1="329" x2="352" y1="263" y2="263"/>
+  <path d="M 343.98,267.08 L 352,263 L 343.98,258.92" fill="none" opacity="1" stroke="#A4AFBA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#F5F7F9" height="84" opacity="1" rx="11" ry="11" width="269" x="354" y="220"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" x="488" y="270">Готовое ТЗ</text>
+  <line stroke="#A4AFBA" stroke-width="2" x1="627" x2="650" y1="263" y2="263"/>
+  <path d="M 641.98,267.08 L 650,263 L 641.98,258.92" fill="none" opacity="1" stroke="#A4AFBA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#F5F7F9" height="84" opacity="1" rx="11" ry="11" width="269" x="652" y="220"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" x="786" y="270">Дизайн</text>
+  <line stroke="#A4AFBA" stroke-width="2" x1="925" x2="948" y1="263" y2="263"/>
+  <path d="M 939.98,267.08 L 948,263 L 939.98,258.92" fill="none" opacity="1" stroke="#A4AFBA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#F5F7F9" height="84" opacity="1" rx="11" ry="11" width="269" x="950" y="220"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" x="1084" y="270">Макет</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="56" y="359">НОВАЯ МОДЕЛЬ  /  СОВМЕСТНОЕ ФОРМИРОВАНИЕ РЕШЕНИЯ</text>
+  <rect fill="#EDF2FA" height="106" opacity="1" rx="12" ry="12" width="374" x="56" y="379"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="74" y="410">МАРКЕТИНГ</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" x="74" y="449">Цели и аудитории</text>
+  <line stroke="#A4AFBA" stroke-width="2" x1="243" x2="640" y1="490" y2="532"/>
+  <path d="M 631.59,535.21 L 640,532 L 632.45,527.10" fill="none" opacity="1" stroke="#A4AFBA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#F1EFF8" height="106" opacity="1" rx="12" ry="12" width="374" x="454" y="379"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="472" y="410">АНАЛИТИКА</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" x="472" y="449">Данные и гипотезы</text>
+  <line stroke="#A4AFBA" stroke-width="2" x1="641" x2="640" y1="490" y2="532"/>
+  <path d="M 636.12,523.88 L 640,532 L 644.27,524.08" fill="none" opacity="1" stroke="#A4AFBA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#E9F5F0" height="106" opacity="1" rx="12" ry="12" width="374" x="852" y="379"/>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1px" text-anchor="start" x="870" y="410">ДИЗАЙН</text>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" x="870" y="449">Концепции и проверка</text>
+  <line stroke="#A4AFBA" stroke-width="2" x1="1039" x2="640" y1="490" y2="532"/>
+  <path d="M 647.55,527.11 L 640,532 L 648.41,535.21" fill="none" opacity="1" stroke="#A4AFBA" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <rect fill="#EFF3FA" height="86" opacity="1" rx="14" ry="14" width="738" x="271" y="540"/>
+  <text fill="#25303B" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle" x="640" y="577">Совместная формулировка решения</text>
+  <text fill="#788390" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle" x="640" y="604">Исследование  →  гипотеза  →  дизайн  →  проверка</text>
+</svg>
