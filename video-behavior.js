@@ -2,7 +2,7 @@
  'use strict';
  const states=new WeakMap(),players=new Set();
  function attach(video){
-  if(states.has(video))return;
+  if(states.has(video)||video.closest('.hero-viewer'))return;
   const hero=video.classList.contains('hero-video');
   const frame=document.createElement('div');frame.className='video-frame'+(hero?' hero-media':'')+(video.classList.contains('case-video-visual-motion')?' case-video-visual-motion-frame':'');
   video.parentNode.insertBefore(frame,video);frame.append(video);
@@ -33,7 +33,7 @@
   video.removeAttribute('autoplay');pauseManaged();
   if(state.automatic){video.muted=true;video.defaultMuted=true;}
   function update(){
-   if(!state.visible||document.hidden){pauseManaged();stopLoading();return;}
+   if(!state.visible||document.hidden||(hero&&document.querySelector('.hero-viewer[open]'))){pauseManaged();stopLoading();return;}
    if(!state.wanted||state.failed||state.blocked){stopLoading();return;}
    if(state.pending)return;
    if(video.ended&&video.loop)video.currentTime=0;
@@ -46,6 +46,11 @@
    }catch(error){state.pending=false;state.blocked=error?.name==='NotAllowedError';fallback();stopLoading();}
   }
   state.update=update;
+  if(hero){
+   const viewer=document.querySelector('.hero-viewer');
+   viewer?.addEventListener('close',update);
+   window.addEventListener('portfolio-hero-video-open',update);
+  }
   video.addEventListener('playing',()=>{if(state.visible&&!document.hidden){state.wanted=true;state.blocked=false;frame.classList.add('video-playing');stopLoading();}else pauseManaged();});
   video.addEventListener('waiting',()=>{fallback();showLoading();});
   video.addEventListener('stalled',()=>{if(video.readyState<3)fallback();});
