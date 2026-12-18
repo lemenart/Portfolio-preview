@@ -910,7 +910,8 @@ body#top>.section-display-contacts{margin-top:var(--home-section-gap)}
  position: fixed;
  z-index: 110;
  inset: auto max(1rem, env(safe-area-inset-right)) var(--cookie-notice-bottom) auto;
- width: min(17rem, calc(100vw - 2rem));
+ box-sizing: border-box;
+ width: min(23rem, calc(100vw - 2rem));
  max-height: calc(100dvh - var(--cookie-notice-bottom) - 1rem);
  overflow: auto;
  padding: .65rem .8rem;
@@ -930,10 +931,14 @@ body:has(.back-to-top:not([hidden])) .cookie-notice {
 .cookie-notice p { margin: 0; }
 .cookie-notice a, .privacy-page a { text-decoration: underline; text-underline-offset: .15em; }
 .cookie-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem .4rem; margin-top: .25rem; }
-.cookie-actions .button { padding: .35rem .65rem; }
+.cookie-actions .button { min-height: 44px; padding: .35rem .65rem; }
+@media (max-width: 370px) {
+ .cookie-actions .button { font-size: 13px; padding-inline: .4rem; }
+ .cookie-actions a { font-size: 13px; }
+}
 .cookie-actions a { display: inline-flex; align-items: center; min-height: 44px; margin-inline-start: auto; }
 .cookie-actions [hidden] { display: none; }
-.privacy-page { max-width: 760px; padding-block: clamp(5rem, 10vw, 8rem) 2rem; }
+.privacy-page { overflow-wrap: anywhere; max-width: 760px; padding-block: clamp(5rem, 10vw, 8rem) 2rem; }
 .privacy-page h1 { font-size: clamp(1.9rem, 5vw, 3.5rem); line-height: 1.08; }
 .privacy-page h2 { margin-top: 2rem; }
 .privacy-page p { margin-block: .65rem; line-height: 1.6; }

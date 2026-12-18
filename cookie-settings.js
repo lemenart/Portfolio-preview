@@ -1,15 +1,16 @@
 (() => {
  const key = 'portfolio-analytics-consent';
- const version = 1;
+ const version = 2;
  const banner = document.querySelector('.cookie-notice');
  const settings = document.querySelector('[data-cookie-settings]');
  if (!banner || !settings) return;
- const decline = banner.querySelector('[data-cookie-choice="decline"]');
+ window.portfolioConsentVersion = version;
 
  function storedChoice() {
   try {
    const record = JSON.parse(localStorage.getItem(key));
-   return record?.version === version && ['allow', 'decline'].includes(record.choice)
+   if (record?.choice === 'decline') return 'decline';
+   return record?.version === version && record.choice === 'allow'
     ? record.choice : null;
   } catch {
    return null;
@@ -21,7 +22,6 @@
  banner.hidden = choice !== null;
  settings.hidden = false;
  settings.addEventListener('click', () => {
-  decline.hidden = false;
   banner.hidden = false;
   banner.querySelector('button').focus();
  });
@@ -30,7 +30,6 @@
   const wasAllowed = choice === 'allow';
   choice = next;
   banner.hidden = choice !== null;
-  decline.hidden = true;
   if (wasAllowed && choice !== 'allow' && window.portfolioMetrikaInstalled) {
    location.reload();
   } else if (!wasAllowed && choice === 'allow') {

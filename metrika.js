@@ -12,7 +12,7 @@
  window.ym=window.ym||function(){(window.ym.a=window.ym.a||[]).push(arguments);};
  window.ym.l=Date.now();
  const script=document.createElement('script');script.async=true;script.src='https://mc.yandex.ru/metrika/tag.js?id='+ID;document.head.append(script);
- window.ym(ID,'init',{ssr:true,webvisor:true,clickmap:true,referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});
+ window.ym(ID,'init',{ssr:true,params:{consent_version:window.portfolioConsentVersion},webvisor:true,clickmap:true,referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});
  const page=location.pathname.slice(sitePath.length)||'index.html';
  const caseId=/^cases\/([^/]+)\.html$/.exec(page)?.[1];
  const articleId=/^stories\/([^/]+)\.html$/.exec(page)?.[1];
